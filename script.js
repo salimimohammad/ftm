@@ -26,15 +26,16 @@ const services = {
 };
 
 // درخت سوال‌ها: هر سوال یا به سوال بعدی میره (next) یا به یه نتیجه ختم میشه (result)
+// note اختیاریه و فقط یه توضیح اضافه به نتیجه نهایی اضافه می‌کنه
 const quizSteps = {
   start: {
     question: "نگرانی اصلی‌ات مربوط به کدوم ناحیه است؟",
     options: [
       { label: "پوست کل صورت", next: "skin" },
-      { label: "لب", result: "lip" },
-      { label: "گونه", result: "cheek" },
-      { label: "اطراف بینی و دهان (خط خنده)", result: "smile" },
-      { label: "تعریق زیاد", result: "sweat" }
+      { label: "لب", next: "lip" },
+      { label: "گونه", next: "cheek" },
+      { label: "اطراف بینی و دهان (خط خنده)", next: "smile" },
+      { label: "تعریق زیاد", next: "sweat" }
     ]
   },
   skin: {
@@ -42,6 +43,34 @@ const quizSteps = {
     options: [
       { label: "افتادگی و شلی پوست", result: "hifu" },
       { label: "کدری، چروک ریز و کیفیت پایین پوست", result: "meso" }
+    ]
+  },
+  lip: {
+    question: "دنبال چه نوع تغییری توی لب هستی؟",
+    options: [
+      { label: "فقط کمی طبیعی‌تر و شاداب‌تر", result: "lip", note: "برای یه نتیجه ظریف و طبیعی، حجم کم پیشنهاد می‌شود." },
+      { label: "حجم محسوس‌تر و پرتر", result: "lip", note: "برای حجم محسوس‌تر، تزریق با مقدار بیشتر در نظر گرفته می‌شود." }
+    ]
+  },
+  cheek: {
+    question: "دوست داری گونه‌ت چه حالتی پیدا کنه؟",
+    options: [
+      { label: "برجستگی ملایم و طبیعی", result: "cheek", note: "برای برجستگی ملایم، حجم کم و فرم طبیعی پیشنهاد می‌شود." },
+      { label: "حجم و فرم محسوس‌تر", result: "cheek", note: "برای فرم محسوس‌تر، حجم بیشتری در نظر گرفته می‌شود." }
+    ]
+  },
+  smile: {
+    question: "خط خنده‌ت چقدر عمیقه؟",
+    options: [
+      { label: "کم‌عمق و تازه‌شروع", result: "smile", note: "برای خط کم‌عمق، یک جلسه معمولاً کافی است." },
+      { label: "عمیق و قدیمی", result: "smile", note: "برای خط عمیق‌تر، ممکن است بیش از یک جلسه لازم باشد." }
+    ]
+  },
+  sweat: {
+    question: "تعریق زیاد بیشتر کجا اذیتت می‌کنه؟",
+    options: [
+      { label: "زیربغل", result: "sweat", note: "تزریق بوتاکس در ناحیه زیربغل انجام می‌شود." },
+      { label: "کف دست یا کف پا", result: "sweat", note: "تزریق بوتاکس در ناحیه کف دست یا پا انجام می‌شود." }
     ]
   }
 };
@@ -76,7 +105,7 @@ function renderStep() {
         history.push(opt.next);
         renderStep();
       } else if (opt.result) {
-        showResult(opt.result);
+        showResult(opt.result, opt.note);
       }
     });
     optionsEl.appendChild(btn);
@@ -85,11 +114,11 @@ function renderStep() {
   backBtn.classList.toggle("hidden", history.length <= 1);
 }
 
-function showResult(key) {
+function showResult(key, note) {
   const service = services[key];
   if (!service) return;
   resultService.textContent = service.name;
-  resultDesc.textContent = service.desc;
+  resultDesc.textContent = note ? service.desc + " " + note : service.desc;
   questionBox.classList.add("hidden");
   resultBox.classList.remove("hidden");
 }
