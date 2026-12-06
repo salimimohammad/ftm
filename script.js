@@ -47,3 +47,28 @@ retryBtn.addEventListener("click", function () {
   resultBox.classList.add("hidden");
   questionBox.classList.remove("hidden");
 });
+
+// شماره واتساپ کلینیک - این رو با شماره واقعی جایگزین کن
+const CLINIC_WHATSAPP = "98912XXXXXXX";
+
+const bookingForm = document.getElementById("booking-form");
+const bookingError = document.getElementById("booking-error");
+
+bookingForm.addEventListener("submit", function (e) {
+  e.preventDefault();
+  const name = document.getElementById("b-name").value.trim();
+  const phone = document.getElementById("b-phone").value.trim();
+  const service = document.getElementById("b-service").value;
+
+  if (!name || !phone) {
+    bookingError.classList.add("show");
+    return;
+  }
+  bookingError.classList.remove("show");
+
+  let message = "سلام، درخواست نوبت دارم.\nنام: " + name + "\nشماره تماس: " + phone;
+  if (service) message += "\nخدمت موردنظر: " + service;
+
+  const url = "https://wa.me/" + CLINIC_WHATSAPP + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
+});

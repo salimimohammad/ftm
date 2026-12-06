@@ -94,26 +94,70 @@
 
 <section id="content" class="content-section container">
   <h2>آموزش</h2>
+
+  <h3 class="content-sub">فیلم</h3>
   <div class="content-grid">
     <div class="content-card">
       <span class="content-icon">▶</span>
-      <p>فیلم</p>
+      <p>فیلم معرفی هایفو</p>
+      <span class="content-tag">به‌زودی</span>
+    </div>
+    <div class="content-card">
+      <span class="content-icon">▶</span>
+      <p>تفاوت فیلر و بوتاکس</p>
+      <span class="content-tag">به‌زودی</span>
+    </div>
+  </div>
+
+  <h3 class="content-sub">عکس</h3>
+  <div class="content-grid">
+    <div class="content-card">
+      <span class="content-icon">🖼</span>
+      <p>نمونه‌کار فیلر گونه</p>
+      <span class="content-tag">به‌زودی</span>
     </div>
     <div class="content-card">
       <span class="content-icon">🖼</span>
-      <p>عکس</p>
+      <p>نمونه‌کار فیلر لب</p>
+      <span class="content-tag">به‌زودی</span>
+    </div>
+  </div>
+
+  <h3 class="content-sub">نوشته</h3>
+  <div class="content-grid">
+    <div class="content-card">
+      <span class="content-icon">📄</span>
+      <p>همه‌چیز درباره مزونیدلینگ</p>
+      <span class="content-tag">به‌زودی</span>
     </div>
     <div class="content-card">
       <span class="content-icon">📄</span>
-      <p>نوشته</p>
+      <p>مراقبت‌های بعد از هایفو</p>
+      <span class="content-tag">به‌زودی</span>
     </div>
   </div>
 </section>
 
 <section id="booking" class="booking container">
   <h2>دریافت نوبت</h2>
-  <p class="muted">این بخش بعداً به فرم یا تقویم نوبت‌دهی واقعی وصل می‌شود.</p>
-  <a href="tel:+98" class="btn btn-primary">تماس برای نوبت</a>
+  <p class="muted">فرم رو پر کن تا پیامت از طریق واتساپ برای کلینیک ارسال بشه.</p>
+
+  <form id="booking-form" class="booking-form">
+    <input type="text" id="b-name" placeholder="نام و نام خانوادگی" required>
+    <input type="tel" id="b-phone" placeholder="شماره تماس" required>
+    <select id="b-service">
+      <option value="">خدمت موردنظر (اختیاری)</option>
+      <option>مزونیدلینگ</option>
+      <option>جالاپرو</option>
+      <option>بوتاکس تعریق</option>
+      <option>فیلر گونه</option>
+      <option>هایفو</option>
+      <option>فیلر لب</option>
+      <option>فیلر خط خنده</option>
+    </select>
+    <p id="booking-error" class="field-error">لطفاً نام و شماره تماس را وارد کنید.</p>
+    <button type="submit" class="btn btn-primary">ارسال درخواست نوبت</button>
+  </form>
 </section>
 
 <footer id="contact" class="site-footer">
