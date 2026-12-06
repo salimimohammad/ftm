@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کلینیک دکتر [نام پزشک] | پوست و زیبایی</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">دکتر [نام پزشک]</div>
+    <nav>
+      <a href="#services">خدمات</a>
+      <a href="#quiz">تست تشخیص خدمت</a>
+      <a href="#content">آموزش</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a href="#booking" class="btn btn-primary small">دریافت نوبت</a>
+  </div>
+</header>
+
+<section class="hero container">
+  <div class="hero-avatar" aria-hidden="true">👩‍⚕️</div>
+  <div class="hero-text">
+    <h1>دکتر [نام پزشک]</h1>
+    <p class="specialty">متخصص پوست و زیبایی</p>
+    <p class="intro">چند جمله کوتاه درباره سوابق، مدرک و سال‌های تجربه در زمینه درمان‌های غیرجراحی زیبایی.</p>
+    <a href="#booking" class="btn btn-primary">دریافت نوبت</a>
+  </div>
+</section>
+
+<section id="quiz" class="quiz container">
+  <h2>کدوم خدمت مناسب منه؟</h2>
+  <p class="muted">یک سوال کوتاه جواب بده تا پیشنهاد اولیه رو ببینی. تشخیص نهایی همیشه با پزشک است.</p>
+
+  <div id="quiz-question" class="quiz-box">
+    <p class="quiz-label">نگرانی اصلی‌ات چیه؟</p>
+    <div class="quiz-options">
+      <button class="quiz-option" data-service="hifu">افتادگی و شلی پوست صورت</button>
+      <button class="quiz-option" data-service="meso">کدری و بی‌کیفیتی پوست</button>
+      <button class="quiz-option" data-service="sweat">تعریق زیاد</button>
+      <button class="quiz-option" data-service="lip">کم‌حجمی لب</button>
+      <button class="quiz-option" data-service="cheek">کم‌حجمی گونه</button>
+      <button class="quiz-option" data-service="smile">خط خنده عمیق</button>
+    </div>
+  </div>
+
+  <div id="quiz-result" class="quiz-box quiz-result hidden">
+    <p class="result-label">پیشنهاد اولیه:</p>
+    <h3 id="result-service"></h3>
+    <p id="result-desc" class="muted"></p>
+    <div class="result-actions">
+      <a href="#booking" class="btn btn-primary">دریافت نوبت برای این خدمت</a>
+      <button id="quiz-retry" class="btn btn-ghost">دوباره امتحان کن</button>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services container">
+  <h2>خدمات</h2>
+  <div class="service-grid">
+    <div class="service-card">
+      <h3>مزونیدلینگ</h3>
+      <p>تزریق ریز مواد مغذی برای شادابی و بهبود کیفیت پوست.</p>
+    </div>
+    <div class="service-card">
+      <h3>جالاپرو</h3>
+      <p>تحریک تولید کلاژن برای جوان‌سازی و درخشندگی پوست.</p>
+    </div>
+    <div class="service-card">
+      <h3>بوتاکس تعریق</h3>
+      <p>کاهش تعریق بیش‌ازحد با تزریق بوتاکس.</p>
+    </div>
+    <div class="service-card">
+      <h3>فیلر گونه</h3>
+      <p>افزایش حجم و برجستگی طبیعی گونه‌ها.</p>
+    </div>
+    <div class="service-card">
+      <h3>هایفو</h3>
+      <p>لیفت و سفت‌کردن پوست بدون جراحی با امواج آلتراسوند.</p>
+    </div>
+    <div class="service-card">
+      <h3>فیلر لب</h3>
+      <p>افزایش حجم و فرم‌دهی طبیعی لب‌ها.</p>
+    </div>
+    <div class="service-card">
+      <h3>فیلر خط خنده</h3>
+      <p>محو و کم‌رنگ‌کردن خطوط اطراف بینی و دهان.</p>
+    </div>
+  </div>
+</section>
+
+<section id="content" class="content-section container">
+  <h2>آموزش</h2>
+  <div class="content-grid">
+    <div class="content-card">
+      <span class="content-icon">▶</span>
+      <p>فیلم</p>
+    </div>
+    <div class="content-card">
+      <span class="content-icon">🖼</span>
+      <p>عکس</p>
+    </div>
+    <div class="content-card">
+      <span class="content-icon">📄</span>
+      <p>نوشته</p>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking container">
+  <h2>دریافت نوبت</h2>
+  <p class="muted">این بخش بعداً به فرم یا تقویم نوبت‌دهی واقعی وصل می‌شود.</p>
+  <a href="tel:+98" class="btn btn-primary">تماس برای نوبت</a>
+</section>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <p>کلینیک دکتر [نام پزشک] — آدرس و شماره تماس</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
