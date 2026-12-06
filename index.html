@@ -3,14 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>کلینیک دکتر [نام پزشک] | پوست و زیبایی</title>
+<title>دکتر [نام پزشک] | کلینیک پوست و زیبایی</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <div class="logo">دکتر [نام پزشک]</div>
+    <div class="brand">
+      <img src="assets/doctor.png" alt="دکتر [نام پزشک]" class="brand-photo">
+      <div class="logo">دکتر [نام پزشک]<span>متخصص پوست و زیبایی</span></div>
+    </div>
     <nav>
       <a href="#services">خدمات</a>
       <a href="#quiz">تست تشخیص خدمت</a>
@@ -22,18 +25,36 @@
 </header>
 
 <section class="hero container">
-  <div class="hero-avatar" aria-hidden="true">👩‍⚕️</div>
   <div class="hero-text">
+    <span class="eyebrow">کلینیک تخصصی پوست و زیبایی</span>
     <h1>دکتر [نام پزشک]</h1>
-    <p class="specialty">متخصص پوست و زیبایی</p>
-    <p class="intro">چند جمله کوتاه درباره سوابق، مدرک و سال‌های تجربه در زمینه درمان‌های غیرجراحی زیبایی.</p>
-    <a href="#booking" class="btn btn-primary">دریافت نوبت</a>
+    <p class="specialty">متخصص پوست، مو و زیبایی</p>
+    <p class="intro">ارائه‌ی خدمات غیرجراحی زیبایی با رویکردی طبیعی و ایمن؛ از مشاوره تخصصی تا اجرای دقیق‌ترین تکنیک‌های روز دنیا.</p>
+
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>+۸</strong><span>سال تجربه</span></div>
+      <div class="hero-stat"><strong>+۲۰۰۰</strong><span>بیمار راضی</span></div>
+      <div class="hero-stat"><strong>۷</strong><span>خدمت تخصصی</span></div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#booking" class="btn btn-primary">دریافت نوبت</a>
+      <a href="#quiz" class="btn btn-ghost">کدوم خدمت مناسب منه؟</a>
+    </div>
+  </div>
+
+  <div class="hero-photo-wrap">
+    <div class="hero-photo-frame">
+      <img src="assets/doctor.png" alt="دکتر [نام پزشک]" class="hero-photo">
+    </div>
   </div>
 </section>
 
 <section id="quiz" class="quiz container">
-  <h2>کدوم خدمت مناسب منه؟</h2>
-  <p class="muted">یک سوال کوتاه جواب بده تا پیشنهاد اولیه رو ببینی. تشخیص نهایی همیشه با پزشک است.</p>
+  <div class="section-head">
+    <h2>کدوم خدمت مناسب منه؟</h2>
+    <p class="muted">یک سوال کوتاه جواب بده تا پیشنهاد اولیه رو ببینی. تشخیص نهایی همیشه با پزشک است.</p>
+  </div>
 
   <div id="quiz-question" class="quiz-box">
     <p class="quiz-label">نگرانی اصلی‌ات چیه؟</p>
@@ -59,33 +80,43 @@
 </section>
 
 <section id="services" class="services container">
-  <h2>خدمات</h2>
+  <div class="section-head">
+    <h2>خدمات</h2>
+    <p class="muted">هفت خدمت تخصصی برای جوان‌سازی و زیبایی طبیعی پوست</p>
+  </div>
   <div class="service-grid">
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>مزونیدلینگ</h3>
       <p>تزریق ریز مواد مغذی برای شادابی و بهبود کیفیت پوست.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>جالاپرو</h3>
       <p>تحریک تولید کلاژن برای جوان‌سازی و درخشندگی پوست.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>بوتاکس تعریق</h3>
       <p>کاهش تعریق بیش‌ازحد با تزریق بوتاکس.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>فیلر گونه</h3>
       <p>افزایش حجم و برجستگی طبیعی گونه‌ها.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>هایفو</h3>
       <p>لیفت و سفت‌کردن پوست بدون جراحی با امواج آلتراسوند.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>فیلر لب</h3>
       <p>افزایش حجم و فرم‌دهی طبیعی لب‌ها.</p>
     </div>
     <div class="service-card">
+      <div class="service-icon">✦</div>
       <h3>فیلر خط خنده</h3>
       <p>محو و کم‌رنگ‌کردن خطوط اطراف بینی و دهان.</p>
     </div>
@@ -93,7 +124,10 @@
 </section>
 
 <section id="content" class="content-section container">
-  <h2>آموزش</h2>
+  <div class="section-head">
+    <h2>آموزش</h2>
+    <p class="muted">فیلم، عکس و نوشته‌های آموزشی درباره خدمات کلینیک</p>
+  </div>
 
   <h3 class="content-sub">فیلم</h3>
   <div class="content-grid">
@@ -138,7 +172,8 @@
   </div>
 </section>
 
-<section id="booking" class="booking container">
+<section id="booking" class="container">
+<div class="booking">
   <h2>دریافت نوبت</h2>
   <p class="muted">فرم رو پر کن تا پیامت از طریق واتساپ برای کلینیک ارسال بشه.</p>
 
@@ -158,6 +193,7 @@
     <p id="booking-error" class="field-error">لطفاً نام و شماره تماس را وارد کنید.</p>
     <button type="submit" class="btn btn-primary">ارسال درخواست نوبت</button>
   </form>
+</div>
 </section>
 
 <footer id="contact" class="site-footer">
